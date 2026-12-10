@@ -1,4 +1,8 @@
 # gofmt.js
+
+> [!WARNING]
+> This project has been archived and is no longer maintained. Try [@wasm-fmt/gofmt](https://github.com/wasm-fmt/gofmt) instead!
+
 A gofmt tool compiled by GopherJS.
 
 ## Get started
